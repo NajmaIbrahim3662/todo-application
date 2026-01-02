@@ -1,0 +1,5 @@
+# Phase I CLI Todo Application
+# No external dependencies required - Python standard library only
+
+# This file is included for consistency with Python project conventions.
+# All functionality is implemented using Python 3.11+ standard library.
